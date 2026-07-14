@@ -1,0 +1,1 @@
+Parse the Apache-style access log at /app/access.log and write a JSON report to /app/report.json containing exactly three keys: "total_requests" (integer count of log lines), "unique_ips" (integer count of distinct client IP addresses), and "top_path" (string of the most frequently requested URL path).
